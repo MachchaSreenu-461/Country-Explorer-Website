@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Country Explorer</title>
+
+  <link rel="stylesheet" href="lib/leaflet.css" />
+
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Country Explorer</h1>
+
+    <input id="countryInput1" placeholder="Enter first country (e.g. India)" />
+    <input id="countryInput2" placeholder="Enter second country (optional)" />
+    <button onclick="searchCountries()">Search</button>
+
+    <div id="notice"></div>
+    <div id="countryInfo"></div>
+    <div id="map"></div>
+  </div>
+
+  <script src="lib/leaflet.js"></script>
+  <script src="data/world.js"></script>
+  <script src="data/countries.js"></script>
+
+  <!-- External JS file -->
+  <script src="script.js"></script>
+
+</body>
+</html>
